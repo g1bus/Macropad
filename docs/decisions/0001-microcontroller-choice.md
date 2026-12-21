@@ -35,7 +35,7 @@ Budget < 2.00
 
 The macropad will be developed on the PIC16F1445 package. I value learning firmware over PCB component placement at this stage. Removing issues of soldering would improve the likelihood of a successful project.
 
-Both packages support ADC (R5), USB support (R1) and are hand-solderable (R2)
+Both packages support ADC (R5), USB support (R1) and are hand-solderable (R2) [docs/requirements.md](docs/requirements.md)
 
 ## Consequences 
 Using the chosen package introduces several benefits and drawbacks. In benefits: I will no longer have to use V-USB and consequently have to design circuitry or limit data rate between the macropad and computer. I will also not have to design a crystal setup up to clock the chip. 
