@@ -37,7 +37,7 @@ The IC can be both a through-hole package (DIP) or surface-mount (QFN). Dependin
 I have decided that all components used within the project shall be through-hole components to provide greater ease of hand-soldering and replacement and repairability.
 
 Hand-solderability meets requirement R2. 
-[docs/requirements.md](docs/requirements.md)
+[docs/requirements.md](/docs/requirements.md)
 
 ## Consequences
 This decision underpins the project as designing a prototype and proof of concept rather than a product that will go to the market and can be repeatably manufactored. 
